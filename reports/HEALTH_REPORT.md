@@ -1,6 +1,6 @@
 # YAMA Hub Sağlık Raporu
 
-Tarama: 2026-11-30 18:22 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
+Tarama: 2026-12-07 18:27 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
 
 ## Genel durum
 
@@ -34,7 +34,7 @@ Tarama: 2026-11-30 18:22 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
 
 ## Kedi'nin notu
 
-> 🐈 Bugün YAMA-DaZ-Sprachvergleich reposunda gezindim. Her şey olağan görünüyordu; biraz uyudum, sonra gittim.
+> 🐈 Bugün YAMA-Human-Compass reposunda gezindim. Her şey olağan görünüyordu; biraz uyudum, sonra gittim.
 
 ## Ayrıntılar
 
@@ -46,7 +46,7 @@ Tarama: 2026-11-30 18:22 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
 | Bekçi | SECURITY.md | ℹ️ | SECURITY.md yok. |
 | Bekçi | Sızıntı izi | 🟢 | Kök dizinde şüpheli dosya yok. |
 | Bekçi | Dependabot | ⚪ | Kontrol edilemedi (token yetkisi gerekli). |
-| Müfettiş | Aktiflik | 🟡 | Son push 142 gün önce (eşik: 120). |
+| Müfettiş | Aktiflik | 🟡 | Son push 149 gün önce (eşik: 120). |
 | Müfettiş | README | 🟢 | README.md mevcut. |
 | Müfettiş | Açıklama | 🟢 | Repo açıklaması girilmiş. |
 | Müfettiş | CI | ℹ️ | CI workflow tanımlı değil. |
@@ -61,7 +61,7 @@ Tarama: 2026-11-30 18:22 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
 | Bekçi | SECURITY.md | ℹ️ | SECURITY.md yok. |
 | Bekçi | Sızıntı izi | 🟢 | Kök dizinde şüpheli dosya yok. |
 | Bekçi | Dependabot | ⚪ | Kontrol edilemedi (token yetkisi gerekli). |
-| Müfettiş | Aktiflik | 🟡 | Son push 155 gün önce (eşik: 120). |
+| Müfettiş | Aktiflik | 🟡 | Son push 162 gün önce (eşik: 120). |
 | Müfettiş | README | 🟢 | README.md mevcut. |
 | Müfettiş | Açıklama | 🟢 | Repo açıklaması girilmiş. |
 | Müfettiş | CI | ℹ️ | CI workflow tanımlı değil. |
@@ -91,7 +91,7 @@ Tarama: 2026-11-30 18:22 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
 | Bekçi | SECURITY.md | ℹ️ | SECURITY.md yok. |
 | Bekçi | Sızıntı izi | 🟢 | Kök dizinde şüpheli dosya yok. |
 | Bekçi | Dependabot | ⚪ | Kontrol edilemedi (token yetkisi gerekli). |
-| Müfettiş | Aktiflik | 🟡 | Son push 154 gün önce (eşik: 120). |
+| Müfettiş | Aktiflik | 🟡 | Son push 161 gün önce (eşik: 120). |
 | Müfettiş | README | 🟢 | README.md mevcut. |
 | Müfettiş | Açıklama | 🟢 | Repo açıklaması girilmiş. |
 | Müfettiş | CI | ℹ️ | CI workflow tanımlı değil. |
@@ -106,7 +106,7 @@ Tarama: 2026-11-30 18:22 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
 | Bekçi | SECURITY.md | ℹ️ | SECURITY.md yok. |
 | Bekçi | Sızıntı izi | 🟢 | Kök dizinde şüpheli dosya yok. |
 | Bekçi | Dependabot | ⚪ | Kontrol edilemedi (token yetkisi gerekli). |
-| Müfettiş | Aktiflik | 🟡 | Son push 128 gün önce (eşik: 120). |
+| Müfettiş | Aktiflik | 🟡 | Son push 135 gün önce (eşik: 120). |
 | Müfettiş | README | 🟢 | README.md mevcut. |
 | Müfettiş | Açıklama | 🟢 | Repo açıklaması girilmiş. |
 | Müfettiş | CI | ℹ️ | CI workflow tanımlı değil. |
@@ -121,7 +121,7 @@ Tarama: 2026-11-30 18:22 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
 | Bekçi | SECURITY.md | ℹ️ | SECURITY.md yok. |
 | Bekçi | Sızıntı izi | 🟢 | Kök dizinde şüpheli dosya yok. |
 | Bekçi | Dependabot | ⚪ | Kontrol edilemedi (token yetkisi gerekli). |
-| Müfettiş | Aktiflik | 🟡 | Son push 140 gün önce (eşik: 120). |
+| Müfettiş | Aktiflik | 🟡 | Son push 147 gün önce (eşik: 120). |
 | Müfettiş | README | 🟢 | README.md mevcut. |
 | Müfettiş | Açıklama | 🟢 | Repo açıklaması girilmiş. |
 | Müfettiş | CI | ℹ️ | CI workflow tanımlı değil. |
@@ -136,7 +136,7 @@ Tarama: 2026-11-30 18:22 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
 | Bekçi | SECURITY.md | ℹ️ | SECURITY.md yok. |
 | Bekçi | Sızıntı izi | 🟢 | Kök dizinde şüpheli dosya yok. |
 | Bekçi | Dependabot | ⚪ | Kontrol edilemedi (token yetkisi gerekli). |
-| Müfettiş | Aktiflik | 🟡 | Son push 143 gün önce (eşik: 120). |
+| Müfettiş | Aktiflik | 🟡 | Son push 150 gün önce (eşik: 120). |
 | Müfettiş | README | 🟢 | README.md mevcut. |
 | Müfettiş | Açıklama | 🟢 | Repo açıklaması girilmiş. |
 | Müfettiş | CI | 🟢 | GitHub Actions workflow tanımlı. |
@@ -151,7 +151,7 @@ Tarama: 2026-11-30 18:22 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
 | Bekçi | SECURITY.md | 🟢 | Güvenlik politikası mevcut. |
 | Bekçi | Sızıntı izi | 🟢 | Kök dizinde şüpheli dosya yok. |
 | Bekçi | Dependabot | ⚪ | Kontrol edilemedi (token yetkisi gerekli). |
-| Müfettiş | Aktiflik | 🟡 | Son push 140 gün önce (eşik: 90). |
+| Müfettiş | Aktiflik | 🟡 | Son push 147 gün önce (eşik: 90). |
 | Müfettiş | README | 🟢 | README.md mevcut. |
 | Müfettiş | Açıklama | 🟢 | Repo açıklaması girilmiş. |
 | Müfettiş | CI | 🟢 | GitHub Actions workflow tanımlı. |
@@ -166,7 +166,7 @@ Tarama: 2026-11-30 18:22 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
 | Bekçi | SECURITY.md | ℹ️ | SECURITY.md yok. |
 | Bekçi | Sızıntı izi | 🟢 | Kök dizinde şüpheli dosya yok. |
 | Bekçi | Dependabot | ⚪ | Kontrol edilemedi (token yetkisi gerekli). |
-| Müfettiş | Aktiflik | 🟡 | Son push 155 gün önce (eşik: 120). |
+| Müfettiş | Aktiflik | 🟡 | Son push 162 gün önce (eşik: 120). |
 | Müfettiş | README | 🟢 | README.md mevcut. |
 | Müfettiş | Açıklama | 🟢 | Repo açıklaması girilmiş. |
 | Müfettiş | CI | ℹ️ | CI workflow tanımlı değil. |
@@ -185,7 +185,7 @@ Tarama: 2026-11-30 18:22 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
 | Bekçi | SECURITY.md | ℹ️ | SECURITY.md yok. |
 | Bekçi | Sızıntı izi | 🟢 | Kök dizinde şüpheli dosya yok. |
 | Bekçi | Dependabot | ⚪ | Kontrol edilemedi (token yetkisi gerekli). |
-| Müfettiş | Aktiflik | 🟡 | Son push 155 gün önce (eşik: 120). |
+| Müfettiş | Aktiflik | 🟡 | Son push 162 gün önce (eşik: 120). |
 | Müfettiş | README | 🟢 | README.md mevcut. |
 | Müfettiş | Açıklama | 🟢 | Repo açıklaması girilmiş. |
 | Müfettiş | CI | ℹ️ | CI workflow tanımlı değil. |
@@ -208,7 +208,7 @@ Tarama: 2026-11-30 18:22 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
 | Bekçi | SECURITY.md | ℹ️ | SECURITY.md yok. |
 | Bekçi | Sızıntı izi | 🟢 | Kök dizinde şüpheli dosya yok. |
 | Bekçi | Dependabot | ⚪ | Kontrol edilemedi (token yetkisi gerekli). |
-| Müfettiş | Aktiflik | 🟡 | Son push 144 gün önce (eşik: 120). |
+| Müfettiş | Aktiflik | 🟡 | Son push 151 gün önce (eşik: 120). |
 | Müfettiş | README | 🟢 | README.md mevcut. |
 | Müfettiş | Açıklama | 🟢 | Repo açıklaması girilmiş. |
 | Müfettiş | CI | ℹ️ | CI workflow tanımlı değil. |
@@ -223,7 +223,7 @@ Tarama: 2026-11-30 18:22 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
 | Bekçi | SECURITY.md | ℹ️ | SECURITY.md yok. |
 | Bekçi | Sızıntı izi | 🟢 | Kök dizinde şüpheli dosya yok. |
 | Bekçi | Dependabot | ⚪ | Kontrol edilemedi (token yetkisi gerekli). |
-| Müfettiş | Aktiflik | 🟡 | Son push 143 gün önce (eşik: 120). |
+| Müfettiş | Aktiflik | 🟡 | Son push 150 gün önce (eşik: 120). |
 | Müfettiş | README | 🟢 | README.md mevcut. |
 | Müfettiş | Açıklama | 🟢 | Repo açıklaması girilmiş. |
 | Müfettiş | CI | ℹ️ | CI workflow tanımlı değil. |
@@ -238,7 +238,7 @@ Tarama: 2026-11-30 18:22 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
 | Bekçi | SECURITY.md | ℹ️ | SECURITY.md yok. |
 | Bekçi | Sızıntı izi | 🟢 | Kök dizinde şüpheli dosya yok. |
 | Bekçi | Dependabot | ⚪ | Kontrol edilemedi (token yetkisi gerekli). |
-| Müfettiş | Aktiflik | 🟡 | Son push 171 gün önce (eşik: 120). |
+| Müfettiş | Aktiflik | 🟡 | Son push 178 gün önce (eşik: 120). |
 | Müfettiş | README | 🟢 | README.md mevcut. |
 | Müfettiş | Açıklama | 🟢 | Repo açıklaması girilmiş. |
 | Müfettiş | CI | ℹ️ | CI workflow tanımlı değil. |
@@ -253,7 +253,7 @@ Tarama: 2026-11-30 18:22 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
 | Bekçi | SECURITY.md | ℹ️ | SECURITY.md yok. |
 | Bekçi | Sızıntı izi | 🟢 | Kök dizinde şüpheli dosya yok. |
 | Bekçi | Dependabot | ⚪ | Kontrol edilemedi (token yetkisi gerekli). |
-| Müfettiş | Aktiflik | 🟡 | Son push 140 gün önce (eşik: 120). |
+| Müfettiş | Aktiflik | 🟡 | Son push 147 gün önce (eşik: 120). |
 | Müfettiş | README | 🟢 | README.md mevcut. |
 | Müfettiş | Açıklama | 🟢 | Repo açıklaması girilmiş. |
 | Müfettiş | CI | ℹ️ | CI workflow tanımlı değil. |
@@ -268,7 +268,7 @@ Tarama: 2026-11-30 18:22 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
 | Bekçi | SECURITY.md | ℹ️ | SECURITY.md yok. |
 | Bekçi | Sızıntı izi | 🟢 | Kök dizinde şüpheli dosya yok. |
 | Bekçi | Dependabot | ⚪ | Kontrol edilemedi (token yetkisi gerekli). |
-| Müfettiş | Aktiflik | 🟡 | Son push 131 gün önce (eşik: 120). |
+| Müfettiş | Aktiflik | 🟡 | Son push 138 gün önce (eşik: 120). |
 | Müfettiş | README | 🟢 | README.md mevcut. |
 | Müfettiş | Açıklama | 🟢 | Repo açıklaması girilmiş. |
 | Müfettiş | CI | ℹ️ | CI workflow tanımlı değil. |
@@ -283,7 +283,7 @@ Tarama: 2026-11-30 18:22 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
 | Bekçi | SECURITY.md | ℹ️ | SECURITY.md yok. |
 | Bekçi | Sızıntı izi | 🟢 | Kök dizinde şüpheli dosya yok. |
 | Bekçi | Dependabot | ⚪ | Kontrol edilemedi (token yetkisi gerekli). |
-| Müfettiş | Aktiflik | 🟡 | Son push 143 gün önce (eşik: 120). |
+| Müfettiş | Aktiflik | 🟡 | Son push 150 gün önce (eşik: 120). |
 | Müfettiş | README | 🟢 | README.md mevcut. |
 | Müfettiş | Açıklama | ℹ️ | Repo açıklaması boş. |
 | Müfettiş | CI | 🟢 | GitHub Actions workflow tanımlı. |
@@ -298,7 +298,7 @@ Tarama: 2026-11-30 18:22 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
 | Bekçi | SECURITY.md | ℹ️ | SECURITY.md yok. |
 | Bekçi | Sızıntı izi | 🟢 | Kök dizinde şüpheli dosya yok. |
 | Bekçi | Dependabot | ⚪ | Kontrol edilemedi (token yetkisi gerekli). |
-| Müfettiş | Aktiflik | 🟡 | Son push 155 gün önce (eşik: 120). |
+| Müfettiş | Aktiflik | 🟡 | Son push 162 gün önce (eşik: 120). |
 | Müfettiş | README | 🟢 | README.md mevcut. |
 | Müfettiş | Açıklama | 🟢 | Repo açıklaması girilmiş. |
 | Müfettiş | CI | ℹ️ | CI workflow tanımlı değil. |
@@ -313,7 +313,7 @@ Tarama: 2026-11-30 18:22 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
 | Bekçi | SECURITY.md | ℹ️ | SECURITY.md yok. |
 | Bekçi | Sızıntı izi | 🟢 | Kök dizinde şüpheli dosya yok. |
 | Bekçi | Dependabot | ⚪ | Kontrol edilemedi (token yetkisi gerekli). |
-| Müfettiş | Aktiflik | 🟢 | Son push 11 gün önce. |
+| Müfettiş | Aktiflik | 🟢 | Son push 18 gün önce. |
 | Müfettiş | README | 🟢 | README.md mevcut. |
 | Müfettiş | Açıklama | 🟢 | Repo açıklaması girilmiş. |
 | Müfettiş | CI | 🟢 | GitHub Actions workflow tanımlı. |
@@ -328,7 +328,7 @@ Tarama: 2026-11-30 18:22 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
 | Bekçi | SECURITY.md | ℹ️ | SECURITY.md yok. |
 | Bekçi | Sızıntı izi | 🟢 | Kök dizinde şüpheli dosya yok. |
 | Bekçi | Dependabot | ⚪ | Kontrol edilemedi (token yetkisi gerekli). |
-| Müfettiş | Aktiflik | 🟡 | Son push 156 gün önce (eşik: 120). |
+| Müfettiş | Aktiflik | 🟡 | Son push 163 gün önce (eşik: 120). |
 | Müfettiş | README | 🟢 | README.md mevcut. |
 | Müfettiş | Açıklama | 🟢 | Repo açıklaması girilmiş. |
 | Müfettiş | CI | ℹ️ | CI workflow tanımlı değil. |
@@ -343,7 +343,7 @@ Tarama: 2026-11-30 18:22 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
 | Bekçi | SECURITY.md | ℹ️ | SECURITY.md yok. |
 | Bekçi | Sızıntı izi | 🟢 | Kök dizinde şüpheli dosya yok. |
 | Bekçi | Dependabot | ⚪ | Kontrol edilemedi (token yetkisi gerekli). |
-| Müfettiş | Aktiflik | 🟢 | Son push 173 gün önce. |
+| Müfettiş | Aktiflik | 🟢 | Son push 180 gün önce. |
 | Müfettiş | README | 🟢 | README.md mevcut. |
 | Müfettiş | Açıklama | 🟢 | Repo açıklaması girilmiş. |
 | Müfettiş | CI | ℹ️ | CI workflow tanımlı değil. |
@@ -358,7 +358,7 @@ Tarama: 2026-11-30 18:22 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
 | Bekçi | SECURITY.md | ℹ️ | SECURITY.md yok. |
 | Bekçi | Sızıntı izi | 🟢 | Kök dizinde şüpheli dosya yok. |
 | Bekçi | Dependabot | ⚪ | Kontrol edilemedi (token yetkisi gerekli). |
-| Müfettiş | Aktiflik | 🟡 | Son push 150 gün önce (eşik: 120). |
+| Müfettiş | Aktiflik | 🟡 | Son push 157 gün önce (eşik: 120). |
 | Müfettiş | README | 🟢 | README.md mevcut. |
 | Müfettiş | Açıklama | 🟢 | Repo açıklaması girilmiş. |
 | Müfettiş | CI | ℹ️ | CI workflow tanımlı değil. |
@@ -373,7 +373,7 @@ Tarama: 2026-11-30 18:22 UTC · Sahip: `ergunozsoy` · Baraka v0.1.1
 | Bekçi | SECURITY.md | ℹ️ | SECURITY.md yok. |
 | Bekçi | Sızıntı izi | 🟢 | Kök dizinde şüpheli dosya yok. |
 | Bekçi | Dependabot | ⚪ | Kontrol edilemedi (token yetkisi gerekli). |
-| Müfettiş | Aktiflik | 🟡 | Son push 153 gün önce (eşik: 120). |
+| Müfettiş | Aktiflik | 🟡 | Son push 160 gün önce (eşik: 120). |
 | Müfettiş | README | 🟢 | README.md mevcut. |
 | Müfettiş | Açıklama | 🟢 | Repo açıklaması girilmiş. |
 | Müfettiş | CI | ℹ️ | CI workflow tanımlı değil. |
